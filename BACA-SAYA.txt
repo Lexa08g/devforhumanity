@@ -1,0 +1,8 @@
+DevForHumanity, prototipe desain
+
+Buka index.html di browser. Perlu internet (Tailwind dan font diambil dari CDN).
+
+Halaman: index, proyek, detail (Rapor Baca), transparansi, kirim.
+Data proyek dan logika tampilan ada di assets/app.js. Warna dan font ada di blok @theme tiap halaman.
+Semua data adalah contoh. QR tidak bisa dipakai membayar. Unduhan, pembayaran, dan formulir hanya simulasi.
+Untuk Laravel: ganti CDN Tailwind dengan build Vite, dan pindahkan header/footer ke layout Blade.
